@@ -1,0 +1,67 @@
+<!-- https://chatgpt.com/c/688f4b22-6148-8328-bd27-da7bb30a695a -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="index.css">
+  <title>Calculatronic</title>
+</head>
+
+<body>
+  <!-- utiliser cela : CSS Grid Columns, Rows and Gaps : https://www.w3schools.com/CSS/css_grid_columns_rows.asp
+   
+  On va avoir : 
+  CE C B 
+  frac sqrt exp (div)
+  7 8 9 (mult)
+  4 5 6 (-)
+  3 2 1 (+)
+  - 0 , = 
+
+
+  C = clear all
+  CE = clear ce qui est écrit, mais reste dans le calcul actuelle
+  B = back (delete last char)
+  exp = exposant (choisi après exposant quoi)
+  
+  Je veux pouvoir faire des symbole fraction, je veux vrm une calculatrice qui me permet d'écrire comme en math !!!
+
+  -->
+  <div id="screen" class="screen">0</div>
+  <div id="buttons" class="buttons">
+    <button>CE</button>
+    <button>C</button>
+    <button class="delete_button">Back</button>
+
+    <button>frac</button>
+    <button>sqrt</button>
+    <button>exp</button>
+    <button>/</button>
+
+    <button>7</button>
+    <button>8</button>
+    <button>9</button>
+    <button>*</button>
+
+    <button>4</button>
+    <button>5</button>
+    <button>6</button>
+    <button>-</button>
+
+    <button>1</button>
+    <button>2</button>
+    <button>3</button>
+    <button>+</button>
+
+    <button>(-)</button>
+    <button>0</button>
+    <button>,</button>
+    <button>=</button>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+
+</html>
